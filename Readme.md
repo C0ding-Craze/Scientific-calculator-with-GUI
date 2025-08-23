@@ -30,7 +30,7 @@ Ensure you have **Python 3.x** installed. Then, follow these steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/scientific-calculator.git
+https://github.com/C0ding-Craze/Scientific-calculator-with-GUI.git
 
 
 ```
