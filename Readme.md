@@ -32,7 +32,6 @@ Ensure you have **Python 3.x** installed. Then, follow these steps:
 # Clone the repository
 https://github.com/C0ding-Craze/Scientific-calculator-with-GUI.git
 
-
 ```
 
 > Tkinter comes pre-installed with most Python distributions. No additional packages are strictly required.
